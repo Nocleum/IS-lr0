@@ -1,0 +1,6 @@
+{
+  "val_acc": 0.9611111111111111,
+  "val_loss": 0.18609887967662264,
+  "training_seconds": 0.4944837340153754,
+  "epochs_completed": 30
+}
