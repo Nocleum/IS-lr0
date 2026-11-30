@@ -1,0 +1,29 @@
+{
+  "study_name": "lr0_search",
+  "trials_total": 40,
+  "trial_states": {
+    "RUNNING": 0,
+    "COMPLETE": 18,
+    "PRUNED": 22,
+    "FAIL": 0,
+    "WAITING": 0
+  },
+  "expected_trials": 40,
+  "epochs_per_trial": 30,
+  "planned_epochs": 1200,
+  "reported_completed_epochs": 662,
+  "epochs_not_reported_vs_full_budget": 538,
+  "pruned_trials": 22,
+  "epochs_saved_by_pruner": 538,
+  "note": "reported_completed_epochs counts epochs for which objective called trial.report(); it does not count a partially executed epoch that failed before reporting.",
+  "best_trial_number": 21,
+  "best_trial_value": 0.9777777777777777,
+  "best_trial_params": {
+    "lr": 0.0010064659620023365,
+    "n_layers": 3,
+    "hidden": 429,
+    "dropout": 0.4648350324241678,
+    "weight_decay": 0.00018531187458601826,
+    "batch_size": 64
+  }
+}

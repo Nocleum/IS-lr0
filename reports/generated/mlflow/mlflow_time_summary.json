@@ -1,0 +1,15 @@
+{
+  "trial_runs_found_in_mlflow": 40,
+  "trial_states_from_mlflow_tags": {
+    "PRUNED": 22,
+    "COMPLETE": 18
+  },
+  "reported_epochs_in_mlflow": 662,
+  "actual_logged_epoch_seconds_total": 36.4622797400807,
+  "pruned_trials": 22,
+  "epochs_not_run_due_to_pruning": 538,
+  "median_seconds_per_epoch_in_complete_trials": 0.06225417200039374,
+  "estimated_pruner_saved_seconds": 33.49274453621183,
+  "estimated_pruner_saved_minutes": 0.5582124089368639,
+  "caution": "Saved time is an estimate: missing epochs are multiplied by the median measured epoch duration of COMPLETE trials. Actual epoch durations vary by hyperparameters and machine load."
+}
