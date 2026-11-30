@@ -1,0 +1,23 @@
+{
+  "run_id": "e6fc9ce57fc2",
+  "experiment": "lr0",
+  "series": "manual",
+  "status": "completed",
+  "started_at": "2026-11-30T10:59:12.663744+00:00",
+  "ended_at": "2026-11-30T10:59:20.657376+00:00",
+  "commit": "d2139ef31f1bc181c780add3125439ac906b5d41",
+  "dirty_worktree_allowed": false,
+  "versions": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "scikit_learn": "1.9.1",
+    "optuna": "5.1.0",
+    "mlflow": "3.18.0",
+    "numpy": "2.5.5"
+  },
+  "device": "cpu",
+  "num_threads": 1,
+  "seed": 105,
+  "split_seed": 0,
+  "split_sha256": "852aea16f8963ce7dea3033260ee94e119b679084e6a6a89a40655ce52868903"
+}
