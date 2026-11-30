@@ -1,5 +1,3 @@
-# Заполнить параметрами лучшего COMPLETE trial после завершения Optuna.
-# До этого момента оставлена базовая конфигурация-заглушка.
 experiment: lr0
 series: final_best
 split_seed: 0
