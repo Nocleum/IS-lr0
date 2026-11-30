@@ -58,8 +58,7 @@ def train_core(cfg, on_epoch=None):
             total_n += len(yb)
         train_loss = total_loss / total_n
         _, _, train_eval_loss = _predict(model, train_eval_loader, device)
-        _, _, val_loss = _predict(model, val_loader, device)
-        y_val, pred_val, _ = _predict(model, val_loader, device)
+        y_val, pred_val, val_loss = _predict(model, val_loader, device)
         val_acc = float(np.mean(y_val == pred_val))
         epoch_seconds = time.perf_counter() - started
         row = {"epoch": epoch, "train_loss": train_eval_loss, "val_loss": val_loss,

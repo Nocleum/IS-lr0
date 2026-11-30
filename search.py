@@ -53,10 +53,12 @@ def main():
                     nonlocal last, elapsed
                     last = val_acc
                     elapsed += float(row["epoch_seconds"])
-                    mlflow.log_metric("val_acc", val_acc, step=epoch)
-                    mlflow.log_metric("epochs_completed", epoch, step=epoch)
-                    mlflow.log_metric("elapsed_epoch_seconds", elapsed, step=epoch)
-                    mlflow.log_metric("epoch_seconds", float(row["epoch_seconds"]), step=epoch)
+                    mlflow.log_metrics({
+                        "val_acc": val_acc,
+                        "epochs_completed": float(epoch),
+                        "elapsed_epoch_seconds": elapsed,
+                        "epoch_seconds": float(row["epoch_seconds"]),
+                    }, step=epoch)
                     trial.report(val_acc, step=epoch)
                     if trial.should_prune():
                         mlflow.set_tag("state", "PRUNED")
